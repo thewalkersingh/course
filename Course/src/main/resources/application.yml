@@ -20,10 +20,6 @@ spring:
       ddl-auto: update
 
 
-
-
-
-
 #management:
 #  health:
 #    circuitbreakers:
