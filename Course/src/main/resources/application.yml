@@ -1,24 +1,22 @@
 server:
-  port: 8080
+   port: 8080
 
-  application:
-    name: course-server
-
+   application:
+      name: course-server
 
 spring:
-  datasource:
-    url: jdbc:mysql://localhost:3306/course_db?useSSL=false&createDatabaseIfNotExist=true&allowPublicKeyRetrieval=true
-    username: root
-    password: admin
-  jpa:
-    properties:
+   datasource:
+      url: jdbc:mysql://localhost:3306/course_db?useSSL=false&createDatabaseIfNotExist=true&allowPublicKeyRetrieval=true
+      username: root
+      password: admin
+   jpa:
+      properties:
+         hibernate:
+            dialect: org.hibernate.dialect.MySQLDialect
+            show_sql: true
+            format_sql: false
       hibernate:
-        dialect: org.hibernate.dialect.MySQLDialect
-        show_sql: true
-        format_sql: false
-    hibernate:
-      ddl-auto: update
-
+         ddl-auto: update
 
 #management:
 #  health:
